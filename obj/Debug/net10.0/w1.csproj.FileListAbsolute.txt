@@ -1,0 +1,14 @@
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\bin\Debug\net10.0\w1.exe
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\bin\Debug\net10.0\w1.deps.json
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\bin\Debug\net10.0\w1.runtimeconfig.json
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\bin\Debug\net10.0\w1.dll
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\bin\Debug\net10.0\w1.pdb
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\obj\Debug\net10.0\w1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\obj\Debug\net10.0\w1.AssemblyInfoInputs.cache
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\obj\Debug\net10.0\w1.AssemblyInfo.cs
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\obj\Debug\net10.0\w1.csproj.CoreCompileInputs.cache
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\obj\Debug\net10.0\w1.dll
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\obj\Debug\net10.0\refint\w1.dll
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\obj\Debug\net10.0\w1.pdb
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\obj\Debug\net10.0\w1.genruntimeconfig.cache
+C:\Users\mosta\OneDrive\Documents\KodeHodet\Backened module 2\w1\obj\Debug\net10.0\ref\w1.dll
